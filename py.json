@@ -1,0 +1,132 @@
+{
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.fontSize": 16,
+    "editor.fontWeight": "normal",
+    "editor.fontLigatures": true,
+    "editor.formatOnSave": true,
+    "editor.parameterHints.enabled": true,
+    "editor.hover.enabled": "on",
+    "editor.suggest.showStatusBar": false,
+    "editor.suggest.localityBonus": true,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.inlineSuggest.enabled": true,
+    "editor.quickSuggestions": {
+        "other": false,
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.tabCompletion": "on",
+    "editor.suggestSelection": "recentlyUsedByPrefix",
+    "editor.suggest.preview": true,
+    "editor.snippetSuggestions": "inline",
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": true,
+    "editor.guides.indentation": true,
+    "editor.linkedEditing": true,
+    "editor.stickyScroll.enabled": true,
+    "python.analysis.diagnosticMode": "workspace",
+    "terminal.integrated.fontFamily": "JetBrains Mono",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontWeight": "500",
+    "terminal.integrated.fontLigatures.enabled": true,
+    "python.analysis.aiCodeActions": {
+        "implementAbstractClasses": true,
+        "generateSymbol": true,
+        "convertFormatString": true
+    },
+    "pyhon.analysis.indexing": true,
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.packageIndexDepths": [
+        {
+            "name": "sklearn",
+            "depth": 2
+        },
+        {
+            "name": "matplotlib",
+            "depth": 2
+        },
+        {
+            "name": "scipy",
+            "depth": 2
+        },
+        {
+            "name": "django",
+            "depth": 2
+        },
+        {
+            "name": "flask",
+            "depth": 2
+        },
+        {
+            "name": "fastapi",
+            "depth": 2
+        },
+        {
+            "name": "cuda",
+            "depth": 3,
+            "includeAllSymbols": true
+        }
+    ],
+    "python.analysis.completeFunctionParens": true,
+    "python.analysis.inlayHints.variableTypes": true,
+    "python.analysis.inlayHints.functionReturnTypes": true,
+    "python.analysis.inlayHints.callArgumentNames": "off",
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.nextEditSuggestions.fixes": true,
+    "github.copilot.renameSuggestions.triggerAutomatically": true,
+    "terminal.integrated.shellIntegration.enabled": true,
+    "terminal.integrated.suggest.enabled": true,
+    "terminal.integrated.suggest.quickSuggestions": {
+        "commands": "on",
+        "arguments": "on",
+        "unknown": "on"
+    },
+    "terminal.integrated.suggest.suggestOnTriggerCharacters": true,
+    "terminal.integrated.suggest.selectionMode": "partial",
+    "files.autoSave": "afterDelay",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "explorer.confirmDelete": false,
+    "cSpell.language": "en",
+    "cSpell.enabledFileTypes": {
+        "*": false,
+        "python": true,
+        "javascript": true,
+        "typescript": true,
+        "markdown": true,
+        "plaintext": true
+    },
+    "cSpell.numSuggestions": 8,
+    "cSpell.diagnosticLevel": "Warning",
+    "editor.cursorBlinking": "smooth",
+    "editor.inlineSuggest.edits.showCollapsed": true,
+    "editor.inlineSuggest.suppressInSnippetMode": false,
+    "editor.quickSuggestionsDelay": 0,
+    "editor.suggest.selectionMode": "whenTriggerCharacter",
+    "files.autoGuessEncoding": true,
+    "inlineChat.defaultModel": "Auto (copilot)",
+    "github.copilot.chat.anthropic.tools.websearch.enabled": true,
+    "github.copilot.chat.scopeSelection": true,
+    "git.addAICoAuthor": "chatAndAgent",
+    "ruff.codeAction.disableRuleComment": {
+        "enable": false
+    },
+    "ruff.codeAction.fixViolation": {
+        "enable": false
+    },
+    "ruff.configuration": "",
+    "powershell.pester.useLegacyCodeLens": false,
+    "claudeCode.allowDangerouslySkipPermissions": true,
+    "chatgpt.commentCodeLensEnabled": false,
+    "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+    "github.copilot.chat.claudeAgent.allowAutoPermissions": true,
+    "claudeCode.preferredLocation": "panel"
+}

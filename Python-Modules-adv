@@ -1,0 +1,12 @@
+import json
+
+file_path = r"C:\Users\Mehrad\Desktop\Python\p-advanced\py.json"
+
+try:
+    with open(file_path, 'r') as file:
+        content = json.load(file)
+        print(content)
+except FileNotFoundError:
+    print(f"Error: the file at {file_path} was not found.")
+except json.JSONDecoderError:
+    print(f"Error: the file at {file_path} is not a valid JSON file.")
